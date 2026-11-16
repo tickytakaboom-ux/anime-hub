@@ -11,15 +11,15 @@
     @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap');
 
     :root {
-      --bg: #0b1220;
-      --bg2: #061226;
+      --bg: #eee5d4;
+      --bg2: #eee5d4;
       --card: rgba(13,22,40,0.85);
-      --card-border: rgba(255,255,255,0.07);
-      --accent: #06b6d4;
-      --accent2: #3b82f6;
-      --muted: #7e8fa8;
-      --text: #e6eef6;
-      --success: #4ade80;
+      --card-border: rgba(33,31,28,0.07);
+      --accent: #c53427;
+      --accent2: #c53427;
+      --muted: #c53427;
+      --text: #211f1c;
+      --success: #2f8c51;
       --radius: 18px;
     }
 
@@ -53,7 +53,7 @@
     .logo-text {
       font-family: 'Mochiy Pop One', 'Syne', sans-serif;
       font-size: 1.5rem;
-      background: linear-gradient(90deg, #fff59d, #ffeb3b, #ff9800, #ff5722);
+      background: linear-gradient(90deg, #8c8756, #8c8120, #8c5f1c, #8c371c);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
     .header-actions { display: flex; gap: 8px; align-items: center; }
@@ -65,18 +65,18 @@
     }
     .btn-primary {
       background: linear-gradient(135deg, var(--accent), var(--accent2));
-      color: #052226;
+      color: #eee5d4;
       box-shadow: 0 3px 12px rgba(6,182,212,0.3);
     }
     .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(6,182,212,0.45); filter: brightness(1.05); }
     .btn-ghost {
-      background: transparent; border: 1px solid rgba(255,255,255,0.15);
+      background: transparent; border: 1px solid rgba(33,31,28,0.15);
       color: var(--text);
     }
-    .btn-ghost:hover { background: rgba(255,255,255,0.07); transform: translateY(-1px); }
+    .btn-ghost:hover { background: rgba(33,31,28,0.07); transform: translateY(-1px); }
     .btn-danger {
       background: transparent; border: 1px solid rgba(248,113,113,0.3);
-      color: #f87171;
+      color: #8c4040;
     }
     .btn-danger:hover { background: rgba(248,113,113,0.1); transform: translateY(-1px); }
 
@@ -124,7 +124,7 @@
 
     /* ── SKELETON ── */
     .skeleton-box {
-      background: linear-gradient(90deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.04) 100%);
+      background: linear-gradient(90deg, rgba(33,31,28,0.04) 0%, rgba(33,31,28,0.08) 50%, rgba(33,31,28,0.04) 100%);
       background-size: 200% 100%;
       animation: shimmer 1.6s ease infinite;
       border-radius: 10px;
@@ -151,7 +151,7 @@
     .avatar-edit-hint {
       position: absolute; bottom: 0; right: 0;
       width: 28px; height: 28px; border-radius: 50%;
-      background: var(--accent); color: #052226;
+      background: var(--accent); color: #eee5d4;
       display: flex; align-items: center; justify-content: center;
       font-size: 11px; font-weight: 700;
       border: 2px solid var(--bg);
@@ -160,7 +160,7 @@
     /* Avatar picker dropdown */
     .avatar-picker {
       position: absolute; top: 108px; left: 50%; transform: translateX(-50%);
-      background: #0f1a2e; border: 1px solid var(--card-border);
+      background: #eee5d4; border: 1px solid var(--card-border);
       border-radius: 14px; padding: 14px;
       box-shadow: 0 16px 40px rgba(0,0,0,0.6);
       z-index: 200; width: 280px;
@@ -171,7 +171,7 @@
     .picker-emojis { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
     .picker-emoji {
       width: 36px; height: 36px; border-radius: 10px;
-      background: rgba(255,255,255,0.05); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,0.05); border: 1px solid var(--card-border);
       display: flex; align-items: center; justify-content: center;
       font-size: 1.2rem; cursor: pointer;
       transition: background 0.15s, transform 0.15s;
@@ -208,13 +208,13 @@
     .username-input {
       padding: 7px 10px; border-radius: 9px;
       border: 1px solid rgba(6,182,212,0.4);
-      background: rgba(255,255,255,0.06); color: var(--text);
+      background: rgba(33,31,28,0.06); color: var(--text);
       font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700;
       outline: none; width: 160px;
     }
     .username-input:focus { box-shadow: 0 0 0 3px rgba(6,182,212,0.15); }
     .save-username-btn {
-      background: var(--accent); color: #052226;
+      background: var(--accent); color: #eee5d4;
       border: none; border-radius: 8px; padding: 7px 10px;
       cursor: pointer; font-size: 13px; font-weight: 700; font-family: inherit;
       transition: filter 0.15s;
@@ -229,11 +229,11 @@
     .profile-email { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
 
     /* Bio */
-    .bio-text { font-size: 13px; color: #c0c8d6; margin-bottom: 10px; min-height: 20px; }
+    .bio-text { font-size: 13px; color: #211f1c; margin-bottom: 10px; min-height: 20px; }
     .bio-input {
       width: 100%; min-height: 60px; padding: 8px 10px;
       border-radius: 10px; border: 1px solid rgba(6,182,212,0.3);
-      background: rgba(255,255,255,0.05); color: var(--text);
+      background: rgba(33,31,28,0.05); color: var(--text);
       font-family: inherit; font-size: 13px; resize: vertical; outline: none;
     }
     .bio-input:focus { box-shadow: 0 0 0 3px rgba(6,182,212,0.12); }
@@ -247,7 +247,7 @@
     }
     .share-url {
       font-size: 11px; color: var(--muted);
-      background: rgba(255,255,255,0.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,0.04); border: 1px solid var(--card-border);
       border-radius: 8px; padding: 6px 10px; flex: 1; min-width: 0;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
       font-family: monospace;
@@ -264,7 +264,7 @@
     /* ── STATS ── */
     .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
     .stat-box {
-      background: rgba(255,255,255,0.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,0.04); border: 1px solid var(--card-border);
       border-radius: 12px; padding: 14px 10px; text-align: center;
       transition: background 0.2s, border-color 0.2s;
     }
@@ -275,7 +275,7 @@
     /* ── LISTES ── */
     .list-controls { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
     .mini-select {
-      background: rgba(255,255,255,0.06); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,0.06); border: 1px solid var(--card-border);
       color: var(--text); border-radius: 8px; padding: 6px 8px;
       font-size: 12px; font-family: inherit; cursor: pointer;
     }
@@ -285,7 +285,7 @@
 
     .rated-item {
       display: flex; align-items: center; justify-content: space-between;
-      background: rgba(255,255,255,0.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,0.04); border: 1px solid var(--card-border);
       border-radius: 11px; padding: 10px 12px;
       cursor: pointer; gap: 8px;
       animation: cardIn 0.35s ease both;
@@ -301,7 +301,7 @@
       color: var(--text); cursor: pointer; font-family: inherit; font-weight: 700;
       transition: background 0.15s, color 0.15s;
     }
-    .rated-btn:hover { background: var(--accent); color: #052226; border-color: transparent; }
+    .rated-btn:hover { background: var(--accent); color: #eee5d4; border-color: transparent; }
 
     .empty-text { font-size: 13px; color: var(--muted); text-align: center; padding: 20px 0; }
 
@@ -320,30 +320,30 @@
     /* Badge progress */
     .badge-progress-wrap { margin-top: 14px; }
     .badge-progress-label { font-size: 12px; color: var(--muted); margin-bottom: 6px; display: flex; justify-content: space-between; }
-    .badge-progress-bar-bg { height: 6px; border-radius: 6px; background: rgba(255,255,255,0.07); overflow: hidden; }
+    .badge-progress-bar-bg { height: 6px; border-radius: 6px; background: rgba(33,31,28,0.07); overflow: hidden; }
     .badge-progress-bar-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width 0.8s ease; }
 
     /* ── RECO ── */
     .reco-modes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
     .reco-mode-btn {
       padding: 7px 14px; border-radius: 10px;
-      background: rgba(255,255,255,0.05); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,0.05); border: 1px solid var(--card-border);
       color: var(--text); font-family: inherit; font-size: 13px; font-weight: 700;
       cursor: pointer; transition: background 0.15s, border-color 0.15s, transform 0.15s;
     }
-    .reco-mode-btn:hover { background: rgba(255,255,255,0.09); transform: translateY(-1px); }
+    .reco-mode-btn:hover { background: rgba(33,31,28,0.09); transform: translateY(-1px); }
     .reco-mode-btn.active { background: rgba(6,182,212,0.15); border-color: var(--accent); color: var(--accent); box-shadow: 0 4px 14px rgba(6,182,212,0.2); }
 
     .reco-list { display: flex; flex-direction: column; gap: 8px; }
     .tag { display: inline-block; font-size: 10px; padding: 2px 6px; border-radius: 6px; background: rgba(6,182,212,0.15); color: var(--accent); font-weight: 700; margin-left: 5px; }
     .reco-reasons { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
-    .reco-reason { font-size: 10px; padding: 2px 7px; border-radius: 20px; background: rgba(255,255,255,0.07); color: #94a3b8; }
+    .reco-reason { font-size: 10px; padding: 2px 7px; border-radius: 20px; background: rgba(33,31,28,0.07); color: #211f1c; }
 
     /* ── BACK TO TOP ── */
     #topBtn {
       position: fixed; bottom: 22px; right: 22px;
       padding: 10px 14px; font-size: 13px; font-weight: 700;
-      border-radius: 10px; background: var(--accent); color: #052226;
+      border-radius: 10px; background: var(--accent); color: #eee5d4;
       border: none; cursor: pointer; font-family: inherit;
       box-shadow: 0 6px 20px rgba(6,182,212,0.4);
       opacity: 0; transform: translateY(10px); pointer-events: none;
@@ -438,14 +438,14 @@
     .activity-item {
       display:flex; align-items:center; gap:12px;
       padding:10px 12px; border-radius:12px;
-      background:rgba(255,255,255,.04); border:1px solid var(--card-border);
+      background:rgba(33,31,28,.04); border:1px solid var(--card-border);
       transition:background .15s, border-color .15s;
       text-decoration:none; color:var(--text); cursor:pointer;
     }
     .activity-item:hover { background:rgba(6,182,212,.07); border-color:rgba(6,182,212,.25); }
     .activity-poster {
       width:30px; height:42px; border-radius:5px;
-      object-fit:cover; flex-shrink:0; background:#0a1020;
+      object-fit:cover; flex-shrink:0; background:#eee5d4;
     }
     .activity-info { flex:1; min-width:0; }
     .activity-title { font-family:'Syne',sans-serif; font-size:13px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
@@ -459,8 +459,9 @@
       font-display: swap;
     }
   </style>
+<link rel="stylesheet" href="manga-pages.css">
 </head>
-<body class="fonts-not-loaded">
+<body class="fonts-not-loaded" data-manga-page="profile">
 
   <!-- HEADER -->
   <header id="mainHeader">
@@ -477,8 +478,10 @@
       </button>
     </div>
   </header>
+<nav class="manga-nav" aria-label="Les univers AnimeHub"><a href="index.html">Accueil</a><a href="animehub.html">Catalogue</a><a href="animelist.html">Ma liste</a><a href="animequiz.html">Quiz</a><a href="animeplay.html">AnimePlay</a></nav>
 
   <div class="page">
+<section class="manga-page-intro" aria-label="Présentation"><span>05 / MON CARNET</span><h2>Ton aventure, à ta façon.</h2><p>Tes coups de cœur, tes notes et tous les chapitres déjà parcourus.</p></section>
 
     <!-- TOP SECTION -->
     <div class="top-section">

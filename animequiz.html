@@ -10,10 +10,10 @@
     @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap');
 
     :root {
-      --bg: #0b1220; --bg2: #061226;
-      --card: rgba(13,22,40,0.88); --card-border: rgba(255,255,255,0.07);
-      --accent: #06b6d4; --accent2: #3b82f6;
-      --muted: #7e8fa8; --text: #e6eef6; --radius: 16px;
+      --bg: #eee5d4; --bg2: #eee5d4;
+      --card: rgba(13,22,40,0.88); --card-border: rgba(33,31,28,0.07);
+      --accent: #c53427; --accent2: #c53427;
+      --muted: #c53427; --text: #211f1c; --radius: 16px;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -40,12 +40,12 @@
     }
     .logo-text {
       font-family: 'Mochiy Pop One','Syne',sans-serif; font-size: 1.4rem; cursor: pointer;
-      background: linear-gradient(90deg,#fff59d,#ffeb3b,#ff9800,#ff5722);
+      background: linear-gradient(90deg,#8c8756,#8c8120,#8c5f1c,#8c371c);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
     .hbtn {
       padding: 8px 14px; border-radius: 10px;
-      border: 1px solid var(--card-border); background: rgba(255,255,255,.05);
+      border: 1px solid var(--card-border); background: rgba(33,31,28,.05);
       color: var(--text); font-family: inherit; font-size: 13px; font-weight: 700;
       cursor: pointer; transition: background .2s, border-color .2s, transform .15s;
       display: flex; align-items: center; gap: 6px;
@@ -64,7 +64,7 @@
     .quiz-hero-icon { font-size: 3rem; margin-bottom: 10px; display: block; }
     .quiz-hero h1 {
       font-family: 'Syne', sans-serif; font-size: 2.2rem; font-weight: 900;
-      background: linear-gradient(90deg, var(--text), rgba(230,238,246,.6));
+      background: linear-gradient(90deg, var(--text), rgba(33,31,28,.6));
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       margin-bottom: 8px;
     }
@@ -90,7 +90,7 @@
     /* ── STATS PERSO ── */
     .stats-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
     .stat-box {
-      background: rgba(255,255,255,.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,.04); border: 1px solid var(--card-border);
       border-radius: 12px; padding: 14px 10px; text-align: center;
       transition: background .2s;
     }
@@ -103,13 +103,13 @@
       margin-top: 14px; padding: 10px 14px; border-radius: 12px;
       background: rgba(6,182,212,.08); border: 1px solid rgba(6,182,212,.2);
       font-size: 13px; display: flex; align-items: center; gap: 8px;
-      color: rgba(230,238,246,.8);
+      color: rgba(33,31,28,.8);
     }
     .best-cat strong { color: var(--accent); font-family: 'Syne',sans-serif; }
 
     /* Skeleton */
     .skeleton {
-      background: linear-gradient(90deg,rgba(255,255,255,.04) 0%,rgba(255,255,255,.09) 50%,rgba(255,255,255,.04) 100%);
+      background: linear-gradient(90deg,rgba(33,31,28,.04) 0%,rgba(33,31,28,.09) 50%,rgba(33,31,28,.04) 100%);
       background-size: 200% 100%; animation: shimmer 1.6s ease infinite; border-radius: 10px;
     }
     @keyframes shimmer { to { background-position: -200% 0; } }
@@ -120,7 +120,7 @@
     .quiz-mode {
       display: flex; justify-content: space-between; align-items: center;
       padding: 16px 20px; border-radius: 14px;
-      background: rgba(255,255,255,.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,.04); border: 1px solid var(--card-border);
       cursor: pointer; transition: background .2s, border-color .2s, transform .2s, box-shadow .2s;
       position: relative; overflow: hidden;
     }
@@ -132,22 +132,22 @@
     .quiz-mode:hover { background: rgba(6,182,212,.07); border-color: rgba(6,182,212,.3); transform: translateX(4px); }
     .quiz-mode:hover::before { opacity: 1; }
 
-    .quiz-mode[data-color="orange"]::before { background: #f97316; }
+    .quiz-mode[data-color="orange"]::before { background: #8c4a1c; }
     .quiz-mode[data-color="orange"]:hover { border-color: rgba(249,115,22,.3); background: rgba(249,115,22,.06); }
-    .quiz-mode[data-color="purple"]::before { background: #8b5cf6; }
+    .quiz-mode[data-color="purple"]::before { background: #4f348c; }
     .quiz-mode[data-color="purple"]:hover { border-color: rgba(139,92,246,.3); background: rgba(139,92,246,.06); }
-    .quiz-mode[data-color="yellow"]::before { background: #fbbf24; }
+    .quiz-mode[data-color="yellow"]::before { background: #8c6d1c; }
     .quiz-mode[data-color="yellow"]:hover { border-color: rgba(251,191,36,.3); background: rgba(251,191,36,.06); }
-    .quiz-mode[data-color="green"]::before { background: #10b981; }
+    .quiz-mode[data-color="green"]::before { background: #c53427; }
     .quiz-mode[data-color="green"]:hover { border-color: rgba(16,185,129,.3); background: rgba(16,185,129,.06); }
-    .quiz-mode[data-color="red"]::before { background: #ef4444; }
+    .quiz-mode[data-color="red"]::before { background: #8c2828; }
     .quiz-mode[data-color="red"]:hover { border-color: rgba(239,68,68,.3); background: rgba(239,68,68,.06); }
 
     .mode-left { display: flex; align-items: center; gap: 14px; }
     .mode-icon {
       width: 42px; height: 42px; border-radius: 12px;
       display: flex; align-items: center; justify-content: center;
-      font-size: 1.3rem; background: rgba(255,255,255,.06); flex-shrink: 0;
+      font-size: 1.3rem; background: rgba(33,31,28,.06); flex-shrink: 0;
     }
     .mode-title { font-family: 'Syne',sans-serif; font-size: 15px; font-weight: 700; margin-bottom: 2px; }
     .mode-desc { font-size: 12px; color: var(--muted); }
@@ -158,17 +158,17 @@
     .lb-tabs { display: flex; gap: 6px; margin-bottom: 16px; flex-wrap: wrap; }
     .lb-tab {
       padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700;
-      border: 1px solid var(--card-border); background: rgba(255,255,255,.04);
+      border: 1px solid var(--card-border); background: rgba(33,31,28,.04);
       cursor: pointer; transition: all .2s; color: var(--muted);
     }
     .lb-tab.active { background: rgba(6,182,212,.15); border-color: var(--accent); color: var(--accent); }
-    .lb-tab:hover:not(.active) { border-color: rgba(255,255,255,.15); color: var(--text); }
+    .lb-tab:hover:not(.active) { border-color: rgba(33,31,28,.15); color: var(--text); }
 
     .lb-list { display: flex; flex-direction: column; gap: 8px; }
     .lb-row {
       display: flex; align-items: center; gap: 12px;
       padding: 10px 14px; border-radius: 12px;
-      background: rgba(255,255,255,.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,.04); border: 1px solid var(--card-border);
       transition: background .2s;
     }
     .lb-row:hover { background: rgba(6,182,212,.06); }
@@ -178,8 +178,8 @@
       font-family: 'Syne',sans-serif; font-size: 1rem; font-weight: 900;
       width: 28px; text-align: center; flex-shrink: 0;
     }
-    .lb-rank.gold   { color: #fbbf24; }
-    .lb-rank.silver { color: #94a3b8; }
+    .lb-rank.gold   { color: #8c6d1c; }
+    .lb-rank.silver { color: #211f1c; }
     .lb-rank.bronze { color: #b45309; }
 
     .lb-avatar {
@@ -199,7 +199,7 @@
     .history-item {
       display: flex; align-items: center; gap: 12px;
       padding: 10px 12px; border-radius: 12px;
-      background: rgba(255,255,255,.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,.04); border: 1px solid var(--card-border);
     }
     .history-icon { font-size: 1.2rem; flex-shrink: 0; width: 28px; text-align: center; }
     .history-info { flex: 1; min-width: 0; }
@@ -235,8 +235,9 @@
       font-display: swap;
     }
   </style>
+<link rel="stylesheet" href="manga-pages.css">
 </head>
-<body>
+<body data-manga-page="animequiz">
 
   <canvas id="stars"></canvas>
 
@@ -245,6 +246,7 @@
     <a class="hbtn" href="stats.html"><i class="fa-solid fa-chart-bar"></i> Stats</a>
     <button class="hbtn" id="goProfile"><i class="fa-solid fa-user"></i> Profil</button>
   </header>
+<nav class="manga-nav" aria-label="Les univers AnimeHub"><a href="index.html">Accueil</a><a href="animehub.html">Catalogue</a><a href="animelist.html">Ma liste</a><a href="animequiz.html" aria-current="page">Quiz</a><a href="animeplay.html">AnimePlay</a></nav>
 
   <div class="page">
 
@@ -255,21 +257,8 @@
       <p>Teste ta culture anime et grimpe dans le classement</p>
     </div>
 
-    <!-- Stats perso -->
-    <div class="card" style="animation-delay:.05s;" id="statsCard">
-      <div class="card-title"><i class="fa-solid fa-chart-simple"></i> Mes statistiques</div>
-      <div id="statsContent">
-        <!-- Skeleton -->
-        <div class="stats-grid" id="statsSkeleton">
-          <div class="skeleton" style="height:72px;border-radius:12px;"></div>
-          <div class="skeleton" style="height:72px;border-radius:12px;"></div>
-          <div class="skeleton" style="height:72px;border-radius:12px;"></div>
-        </div>
-      </div>
-    </div>
-
     <!-- Modes quiz -->
-    <div class="card" style="animation-delay:.1s;">
+    <div class="card quiz-modes-card" style="animation-delay:.1s;">
       <div class="card-title"><i class="fa-solid fa-gamepad"></i> Choisir un mode</div>
       <div class="modes-grid">
 
@@ -325,6 +314,19 @@
       <div class="card-title"><i class="fa-solid fa-clock-rotate-left"></i> Dernières parties</div>
       <div class="history-list" id="historyList">
         <div class="history-empty">Aucune partie jouée récemment.</div>
+      </div>
+    </div>
+
+    <!-- Stats perso -->
+    <div class="card" style="animation-delay:.05s;" id="statsCard">
+      <div class="card-title"><i class="fa-solid fa-chart-simple"></i> Mes statistiques</div>
+      <div id="statsContent">
+        <!-- Skeleton -->
+        <div class="stats-grid" id="statsSkeleton">
+          <div class="skeleton" style="height:72px;border-radius:12px;"></div>
+          <div class="skeleton" style="height:72px;border-radius:12px;"></div>
+          <div class="skeleton" style="height:72px;border-radius:12px;"></div>
+        </div>
       </div>
     </div>
 

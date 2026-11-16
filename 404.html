@@ -9,10 +9,10 @@
     @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap');
 
     :root {
-      --bg: #0b1220; --bg2: #061226;
-      --card: rgba(13,22,40,0.88); --card-border: rgba(255,255,255,0.07);
-      --accent: #06b6d4; --accent2: #3b82f6;
-      --muted: #7e8fa8; --text: #e6eef6;
+      --bg: #eee5d4; --bg2: #eee5d4;
+      --card: rgba(13,22,40,0.88); --card-border: rgba(33,31,28,0.07);
+      --accent: #c53427; --accent2: #c53427;
+      --muted: #c53427; --text: #211f1c;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -50,8 +50,8 @@
 
     @keyframes glitch {
       0%, 90%, 100% { transform: none; filter: drop-shadow(0 0 40px rgba(6,182,212,0.35)); }
-      92% { transform: translate(-3px, 1px) skewX(-1deg); filter: drop-shadow(3px 0 0 #ef4444) drop-shadow(-3px 0 0 #06b6d4); }
-      94% { transform: translate(3px, -1px) skewX(1deg); filter: drop-shadow(-3px 0 0 #ef4444) drop-shadow(3px 0 0 #06b6d4); }
+      92% { transform: translate(-3px, 1px) skewX(-1deg); filter: drop-shadow(3px 0 0 #8c2828) drop-shadow(-3px 0 0 #c53427); }
+      94% { transform: translate(3px, -1px) skewX(1deg); filter: drop-shadow(-3px 0 0 #8c2828) drop-shadow(3px 0 0 #c53427); }
       96% { transform: none; filter: drop-shadow(0 0 40px rgba(6,182,212,0.35)); }
     }
 
@@ -75,7 +75,7 @@
     .btn-primary {
       padding: 12px 24px; border-radius: 12px; border: none;
       background: linear-gradient(135deg, var(--accent), var(--accent2));
-      color: #052226; font-family: inherit; font-size: 14px; font-weight: 700;
+      color: #eee5d4; font-family: inherit; font-size: 14px; font-weight: 700;
       cursor: pointer; text-decoration: none;
       box-shadow: 0 4px 18px rgba(6,182,212,0.35);
       transition: transform .15s, filter .15s, box-shadow .15s;
@@ -91,7 +91,7 @@
       transition: background .2s, color .2s, border-color .2s, transform .15s;
       display: inline-flex; align-items: center; gap: 7px;
     }
-    .btn-ghost:hover { background: rgba(255,255,255,.07); color: var(--text); border-color: rgba(255,255,255,.15); transform: translateY(-2px); }
+    .btn-ghost:hover { background: rgba(33,31,28,.07); color: var(--text); border-color: rgba(33,31,28,.15); transform: translateY(-2px); }
 
     /* ── Suggestions ── */
     .suggestions {
@@ -109,7 +109,7 @@
     .suggestion-link {
       display: flex; align-items: center; gap: 10px;
       padding: 10px 12px; border-radius: 10px;
-      background: rgba(255,255,255,.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,.04); border: 1px solid var(--card-border);
       text-decoration: none; color: var(--text); font-size: 14px; font-weight: 500;
       transition: background .15s, border-color .15s, transform .15s;
     }
@@ -122,7 +122,7 @@
     .logo {
       position: fixed; top: 20px; left: 24px; z-index: 10;
       font-family: 'Mochiy Pop One', 'Syne', sans-serif; font-size: 1.3rem;
-      background: linear-gradient(90deg,#fff59d,#ffeb3b,#ff9800,#ff5722);
+      background: linear-gradient(90deg,#8c8756,#8c8120,#8c5f1c,#8c371c);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       text-decoration: none; cursor: pointer;
     }
@@ -138,8 +138,9 @@
       font-display: swap;
     }
   </style>
+<link rel="stylesheet" href="manga-pages.css">
 </head>
-<body>
+<body data-manga-page="404">
 
   <canvas id="stars"></canvas>
 

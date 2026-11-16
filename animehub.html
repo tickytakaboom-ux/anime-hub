@@ -6,19 +6,19 @@
   <title>AnimeHub</title>
   <style>
     :root {
-	  --bg: #0f1724;
-	  --card: #0b1220;
-	  --muted: #9ca3af;
-	  --accent: #06b6d4;
-	  --glass: rgba(255,255,255,0.04);
+	  --bg: #eee5d4;
+	  --card: #eee5d4;
+	  --muted: #211f1c;
+	  --accent: #c53427;
+	  --glass: rgba(33,31,28,0.04);
 	}
 
 	/* 🌌 Global */
 	body {
 	  margin: 0;
 	  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-	  background: linear-gradient(180deg,#0b1220 0%, #061226 100%);
-	  color: #e6eef6;
+	  background: linear-gradient(180deg,#eee5d4 0%, #eee5d4 100%);
+	  color: #211f1c;
 	  -webkit-font-smoothing: antialiased;
 	  -moz-osx-font-smoothing: grayscale;
 	  transition: background 0.3s ease;
@@ -59,25 +59,25 @@
 	input.search {
 	  padding: 10px 12px 10px 36px;
 	  border-radius: 10px;
-	  border: 1px solid rgba(255,255,255,0.06);
+	  border: 1px solid rgba(33,31,28,0.06);
 	  background: var(--glass);
 	  color: inherit;
 	  min-width: 220px;
 	  transition: 0.3s;
-	  box-shadow: 0 0 4px rgba(255,255,255,0.1);
+	  box-shadow: 0 0 4px rgba(33,31,28,0.1);
 	}
 	input.search:focus { border-color: var(--accent); box-shadow: 0 0 12px rgba(6,182,212,0.3); outline: none; }
 	.select, .select-sm {
 	  padding: 10px 12px;
 	  border-radius: 10px;
 	  background: var(--glass);
-	  border: 1px solid rgba(255,255,255,0.06);
+	  border: 1px solid rgba(33,31,28,0.06);
 	  color: inherit;
 	  transition: 0.3s;
-	  box-shadow: 0 0 4px rgba(255,255,255,0.1);
+	  box-shadow: 0 0 4px rgba(33,31,28,0.1);
 	}
 	.select:hover, .select-sm:hover { border-color: var(--accent); box-shadow: 0 0 10px rgba(6,182,212,0.25); }
-	.select option, .select-sm option { color: #e6eef6; background-color: var(--card); }
+	.select option, .select-sm option { color: #211f1c; background-color: var(--card); }
 	@media (max-width:720px) {
 		.controls > select, input.search { flex: 1 1 100%; }
 	}
@@ -91,7 +91,7 @@
 
 	/* Cartes anime avec hover néon */
 	.card {
-	  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.06));
+	  background: linear-gradient(180deg, rgba(33,31,28,0.03), rgba(0,0,0,0.06));
 	  border-radius: 14px;
 	  overflow: hidden;
 	  box-shadow: 0 6px 18px rgba(6,182,212,0.4);
@@ -102,7 +102,7 @@
 	  transform: translateY(-4px) rotateZ(-0.2deg);;
 	  box-shadow: 0 12px 30px rgba(6,182,212,0.6), 0 0 20px rgba(6,182,212,0.25);
 	}
-	.card img { width: 100%; aspect-ratio: 2/3; object-fit: cover; display: block; background: #111; transition: 0.3s; }
+	.card img { width: 100%; aspect-ratio: 2/3; object-fit: cover; display: block; background: #eee5d4; transition: 0.3s; }
 	.card:hover img { filter: brightness(1.1); }
 
 	/* Card content */
@@ -114,8 +114,8 @@
 
 	/* Boutons */
 	.btn {
-	  background: linear-gradient(135deg, var(--accent), #0fc1e5);
-	  color: #052226;
+	  background: linear-gradient(135deg, var(--accent), #c53427);
+	  color: #eee5d4;
 	  padding: 8px 14px;
 	  border-radius: 10px;
 	  border: none;
@@ -132,7 +132,7 @@
 	/* Favoris / rating */
 	.fav-btn {
 	  background: transparent;
-	  border: 1px solid rgba(255,255,255,0.06);
+	  border: 1px solid rgba(33,31,28,0.06);
 	  color: var(--accent);
 	  padding: 6px 8px;
 	  border-radius: 8px;
@@ -141,7 +141,7 @@
 	  font-size: 14px;
 	  transition: 0.2s;
 	}
-	.fav-btn:hover { background: rgba(255,255,255,0.08); backdrop-filter: blur(4px) }
+	.fav-btn:hover { background: rgba(33,31,28,0.08); backdrop-filter: blur(4px) }
 
 	/* Rating badges */
 	.rating { background: rgba(0,0,0,0.45); padding: 4px 8px; border-radius: 12px; font-weight: 700; font-size: 13px; }
@@ -168,7 +168,7 @@
 	#backToTop {
 	  position: fixed; bottom: 22px; right: 22px; padding: 10px 14px;
 	  font-size: 16px; border-radius: 10px; background: var(--accent);
-	  color: #052226; border: none; cursor: pointer; font-weight: 700;
+	  color: #eee5d4; border: none; cursor: pointer; font-weight: 700;
 	  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
 	  transition: opacity .2s ease, transform .2s ease;
 	}
@@ -183,7 +183,7 @@
 	  position: absolute;
 	  top: 10px;
 	  left: 10px;
-	  background: #ff4500;
+	  background: #8c3a1c;
 	  color: white;
 	  font-size: 11px;
 	  padding: 2px 6px;
@@ -211,7 +211,7 @@
 	  display: flex;
 	  align-items: center;
 	  gap: 6px;
-	  background: rgba(255,255,255,0.12);
+	  background: rgba(33,31,28,0.12);
 	  padding: 6px 14px;
 	  border-radius: 999px;
 	  color: white;
@@ -221,13 +221,13 @@
 	  transition: background 0.2s;
 	  z-index: 100;
 	}
-	#userBox:hover { background: rgba(255,255,255,0.2); }
+	#userBox:hover { background: rgba(33,31,28,0.2); }
 
 	.notif-container { 
 	  position: relative; 
 	}
 	.notif-container:hover {
-	  background: rgba(255,255,255,0.12);
+	  background: rgba(33,31,28,0.12);
 	}
 	.notif-badge {
 	  position: absolute;
@@ -242,7 +242,7 @@
 	  align-items: center;
 	  justify-content: center;
 
-	  background: #ef4444; /* rouge clean */
+	  background: #8c2828; /* rouge clean */
 	  color: white;
 
 	  font-size: 10px;
@@ -250,7 +250,7 @@
 	  line-height: 1;
 
 	  border-radius: 999px;
-	  border: 2px solid #0b1220; /* fond du header */
+	  border: 2px solid #eee5d4; /* fond du header */
 
 	  box-shadow: 0 2px 6px rgba(0,0,0,0.6);
 	  z-index: 200;
@@ -263,7 +263,7 @@
 	  width: 320px;
 	  max-height: 60vh;
 	  overflow-y: auto;
-	  background: #0f172a;
+	  background: #eee5d4;
 	  border-radius: 14px;
 	  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
 	  z-index: 1000;
@@ -295,8 +295,8 @@
 	#notifList li {
 	  padding: 12px 14px;
 	  font-size: 14px;
-	  border-bottom: 1px solid rgba(255,255,255,0.08);
-	  color: #e6eef6;
+	  border-bottom: 1px solid rgba(33,31,28,0.08);
+	  color: #211f1c;
 	}
 
 	#notifList li:last-child {
@@ -304,7 +304,7 @@
 	}
 
 	#notifList li:hover {
-	  background: rgba(255,255,255,0.05);
+	  background: rgba(33,31,28,0.05);
 	}
 	.notif-badge.show {
 	  display: flex;
@@ -332,8 +332,9 @@
   <link rel="apple-touch-icon" sizes="76x76" href="icon_animehub.png">
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="stylesheet" href="manga-pages.css">
 </head>
-<body>
+<body data-manga-page="animehub">
     <header>
       <div>
         <h1 id="homeLogo" style="cursor:pointer;">AnimeHub</h1>
@@ -382,7 +383,9 @@
 	    </div>
 	  </div>
     </header>
+<nav class="manga-nav" aria-label="Les univers AnimeHub"><a href="index.html">Accueil</a><a href="animehub.html" aria-current="page">Catalogue</a><a href="animelist.html">Ma liste</a><a href="animequiz.html">Quiz</a><a href="animeplay.html">AnimePlay</a></nav>
 	<div class="container">
+<section class="manga-page-intro" aria-label="Présentation"><span>01 / DÉCOUVRIR</span><h2>Trouve ta prochaine obsession.</h2><p>Explore le catalogue et déniche les histoires qui te ressemblent.</p></section>
     <main>
       <div id="grid" class="grid" style="display:none"></div>
 	  <div id="loading" style="color:var(--muted); text-align:center; padding:40px 0;">Les pages du Death Note s’écrivent… Patience</div>

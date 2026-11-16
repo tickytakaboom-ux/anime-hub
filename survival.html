@@ -9,11 +9,11 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap');
     :root {
-      --bg:#0b1220; --bg2:#061226;
-      --card:rgba(13,22,40,0.88); --card-border:rgba(255,255,255,0.07);
-      --accent:#06b6d4; --accent2:#3b82f6;
-      --muted:#7e8fa8; --text:#e6eef6; --radius:16px;
-      --danger:#ef4444; --success:#22c55e;
+      --bg:#eee5d4; --bg2:#eee5d4;
+      --card:rgba(13,22,40,0.88); --card-border:rgba(33,31,28,0.07);
+      --accent:#c53427; --accent2:#c53427;
+      --muted:#c53427; --text:#211f1c; --radius:16px;
+      --danger:#8c2828; --success:#1c8c45;
     }
     *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
     body {
@@ -32,12 +32,12 @@
     }
     .logo-text {
       font-family:'Mochiy Pop One','Syne',sans-serif; font-size:1.4rem; cursor:pointer;
-      background:linear-gradient(90deg,#fff59d,#ffeb3b,#ff9800,#ff5722);
+      background:linear-gradient(90deg,#8c8756,#8c8120,#8c5f1c,#8c371c);
       -webkit-background-clip:text; -webkit-text-fill-color:transparent;
     }
     .hbtn {
       padding:8px 14px; border-radius:10px;
-      border:1px solid var(--card-border); background:rgba(255,255,255,.05);
+      border:1px solid var(--card-border); background:rgba(33,31,28,.05);
       color:var(--text); font-family:inherit; font-size:13px; font-weight:700;
       cursor:pointer; text-decoration:none; display:flex; align-items:center; gap:6px;
       transition:background .2s,border-color .2s,transform .15s;
@@ -69,15 +69,15 @@
     }
     .hud-streak {
       font-size:12px; font-weight:700; color:var(--muted);
-      background:rgba(255,255,255,.05); border:1px solid var(--card-border);
+      background:rgba(33,31,28,.05); border:1px solid var(--card-border);
       padding:4px 10px; border-radius:999px;
     }
-    .hud-streak.hot { color:#f97316; border-color:rgba(249,115,22,.4); background:rgba(249,115,22,.08); }
+    .hud-streak.hot { color:#8c4a1c; border-color:rgba(249,115,22,.4); background:rgba(249,115,22,.08); }
 
     /* ── PROGRESS ── */
     .progress-bar-bg {
       height:4px; border-radius:999px;
-      background:rgba(255,255,255,.07); margin-bottom:20px; overflow:hidden;
+      background:rgba(33,31,28,.07); margin-bottom:20px; overflow:hidden;
     }
     .progress-bar-fill {
       height:100%; border-radius:999px;
@@ -97,19 +97,19 @@
     .answer-btn {
       display:flex; align-items:center; gap:12px;
       padding:12px 16px; border-radius:12px;
-      border:1px solid var(--card-border); background:rgba(255,255,255,.04);
+      border:1px solid var(--card-border); background:rgba(33,31,28,.04);
       color:var(--text); font-family:inherit; font-size:14px; font-weight:500;
       cursor:pointer; text-align:left;
       transition:background .15s,border-color .15s,transform .1s;
     }
     .answer-btn:hover:not(:disabled) { background:rgba(6,182,212,.08); border-color:rgba(6,182,212,.35); transform:translateX(3px); }
     .answer-btn:disabled { cursor:default; }
-    .answer-btn.correct { background:rgba(34,197,94,.15); border-color:#22c55e; color:#4ade80; }
-    .answer-btn.wrong   { background:rgba(239,68,68,.15);  border-color:#ef4444; color:#f87171; }
+    .answer-btn.correct { background:rgba(34,197,94,.15); border-color:#1c8c45; color:#2f8c51; }
+    .answer-btn.wrong   { background:rgba(239,68,68,.15);  border-color:#8c2828; color:#8c4040; }
     .answer-letter {
       width:28px; height:28px; border-radius:8px; flex-shrink:0;
       display:flex; align-items:center; justify-content:center;
-      background:rgba(255,255,255,.08); font-size:12px; font-weight:900;
+      background:rgba(33,31,28,.08); font-size:12px; font-weight:900;
       font-family:'Syne',sans-serif;
     }
 
@@ -136,7 +136,7 @@
     .result-stats { display:flex; gap:10px; margin-bottom:20px; }
     .result-stat {
       flex:1; padding:14px 10px; border-radius:12px; text-align:center;
-      background:rgba(255,255,255,.04); border:1px solid var(--card-border);
+      background:rgba(33,31,28,.04); border:1px solid var(--card-border);
     }
     .result-stat-value { font-family:'Syne',sans-serif; font-size:1.5rem; font-weight:900; color:var(--accent); }
     .result-stat-label { font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; margin-top:3px; }
@@ -144,13 +144,13 @@
       display:flex; align-items:center; justify-content:center; gap:8px;
       padding:10px 14px; border-radius:12px; margin-bottom:16px;
       background:rgba(251,191,36,.1); border:1px solid rgba(251,191,36,.3);
-      color:#fbbf24; font-size:13px; font-weight:700;
+      color:#8c6d1c; font-size:13px; font-weight:700;
     }
     .result-btns { display:flex; flex-direction:column; gap:8px; }
     .btn-primary {
       padding:12px; border-radius:12px; border:none;
       background:linear-gradient(135deg,var(--accent),var(--accent2));
-      color:#052226; font-family:inherit; font-size:14px; font-weight:700;
+      color:#eee5d4; font-family:inherit; font-size:14px; font-weight:700;
       cursor:pointer; transition:transform .15s,filter .15s;
     }
     .btn-primary:hover { transform:translateY(-2px); filter:brightness(1.05); }
@@ -160,7 +160,7 @@
       color:var(--muted); font-family:inherit; font-size:14px; font-weight:700;
       cursor:pointer; transition:background .2s,color .2s;
     }
-    .btn-ghost:hover { background:rgba(255,255,255,.06); color:var(--text); }
+    .btn-ghost:hover { background:rgba(33,31,28,.06); color:var(--text); }
 
     /* ── ÉCRAN ACCUEIL ── */
     .intro-icon { font-size:3rem; text-align:center; display:block; margin-bottom:16px; }
@@ -170,7 +170,7 @@
     .intro-rule {
       display:flex; align-items:center; gap:10px;
       padding:10px 14px; border-radius:10px;
-      background:rgba(255,255,255,.04); border:1px solid var(--card-border);
+      background:rgba(33,31,28,.04); border:1px solid var(--card-border);
       font-size:13px;
     }
     .intro-rule-icon { font-size:1.1rem; flex-shrink:0; }
@@ -192,8 +192,8 @@
       background:rgba(239,68,68,.07); border:1px solid rgba(239,68,68,.2);
     }
     .revision-question { font-size:13px; font-weight:700; margin-bottom:4px; color:var(--text); }
-    .revision-answer { font-size:12px; color:#4ade80; font-weight:600; }
-    .revision-given { font-size:11px; color:#f87171; margin-top:2px; }
+    .revision-answer { font-size:12px; color:#2f8c51; font-weight:600; }
+    .revision-given { font-size:11px; color:#8c4040; margin-top:2px; }
 
     @media(max-width:500px) {
       body { overflow-x:hidden; }
@@ -211,13 +211,15 @@
       font-display:swap;
     }
   </style>
+<link rel="stylesheet" href="manga-pages.css">
 </head>
-<body>
+<body data-manga-page="survival">
   <canvas id="stars"></canvas>
   <header>
     <span class="logo-text" id="homeLogo">AnimeHub</span>
     <a class="hbtn" href="animequiz.html"><i class="fa-solid fa-arrow-left"></i> Quiz</a>
   </header>
+<nav class="manga-nav" aria-label="Les univers AnimeHub"><a href="index.html">Accueil</a><a href="animehub.html">Catalogue</a><a href="animelist.html">Ma liste</a><a href="animequiz.html">Quiz</a><a href="animeplay.html">AnimePlay</a></nav>
 
   <div class="page">
     <div class="card" id="gameCard">

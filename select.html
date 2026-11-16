@@ -10,10 +10,10 @@
     @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap');
 
     :root {
-      --bg:#0b1220; --bg2:#061226;
-      --card:rgba(13,22,40,0.88); --card-border:rgba(255,255,255,0.07);
-      --accent:#06b6d4; --accent2:#3b82f6;
-      --muted:#7e8fa8; --text:#e6eef6; --radius:16px;
+      --bg:#eee5d4; --bg2:#eee5d4;
+      --card:rgba(13,22,40,0.88); --card-border:rgba(33,31,28,0.07);
+      --accent:#c53427; --accent2:#c53427;
+      --muted:#c53427; --text:#211f1c; --radius:16px;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -40,12 +40,12 @@
     }
     .logo-text {
       font-family: 'Mochiy Pop One','Syne',sans-serif; font-size: 1.4rem; cursor: pointer;
-      background: linear-gradient(90deg,#fff59d,#ffeb3b,#ff9800,#ff5722);
+      background: linear-gradient(90deg,#8c8756,#8c8120,#8c5f1c,#8c371c);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
     .hbtn {
       padding: 8px 14px; border-radius: 10px;
-      border: 1px solid var(--card-border); background: rgba(255,255,255,.05);
+      border: 1px solid var(--card-border); background: rgba(33,31,28,.05);
       color: var(--text); font-family: inherit; font-size: 13px; font-weight: 700;
       cursor: pointer; transition: background .2s, border-color .2s, transform .15s;
       display: flex; align-items: center; gap: 6px; text-decoration: none;
@@ -66,7 +66,7 @@
     }
     .page-hero h1 {
       font-family: 'Syne', sans-serif; font-size: 1.9rem; font-weight: 900;
-      background: linear-gradient(90deg, var(--text), rgba(230,238,246,.6));
+      background: linear-gradient(90deg, var(--text), rgba(33,31,28,.6));
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       margin-bottom: 8px;
     }
@@ -89,7 +89,7 @@
     .quiz-item {
       display: flex; justify-content: space-between; align-items: center;
       padding: 14px 18px; border-radius: 12px;
-      background: rgba(255,255,255,.04); border: 1px solid var(--card-border);
+      background: rgba(33,31,28,.04); border: 1px solid var(--card-border);
       cursor: pointer; gap: 12px;
       transition: background .2s, border-color .2s, transform .2s;
       position: relative; overflow: hidden;
@@ -119,12 +119,12 @@
     .back-btn {
       display: flex; align-items: center; gap: 8px;
       margin-top: 20px; padding: 10px 16px; border-radius: 12px;
-      border: 1px solid var(--card-border); background: rgba(255,255,255,.04);
+      border: 1px solid var(--card-border); background: rgba(33,31,28,.04);
       color: var(--muted); font-family: inherit; font-size: 13px; font-weight: 700;
       cursor: pointer; transition: background .2s, color .2s, border-color .2s;
       width: fit-content;
     }
-    .back-btn:hover { background: rgba(255,255,255,.07); color: var(--text); border-color: rgba(255,255,255,.15); }
+    .back-btn:hover { background: rgba(33,31,28,.07); color: var(--text); border-color: rgba(33,31,28,.15); }
 
     /* ── ERROR ── */
     .error-state { text-align: center; padding: 60px 20px; color: var(--muted); }
@@ -147,8 +147,9 @@
       font-display: swap;
     }
   </style>
+<link rel="stylesheet" href="manga-pages.css">
 </head>
-<body>
+<body data-manga-page="select">
 
   <canvas id="stars"></canvas>
 
@@ -156,6 +157,7 @@
     <span class="logo-text" id="homeLogo">AnimeHub</span>
     <a class="hbtn" href="animequiz.html"><i class="fa-solid fa-arrow-left"></i> Quiz</a>
   </header>
+<nav class="manga-nav" aria-label="Les univers AnimeHub"><a href="index.html">Accueil</a><a href="animehub.html">Catalogue</a><a href="animelist.html">Ma liste</a><a href="animequiz.html">Quiz</a><a href="animeplay.html">AnimePlay</a></nav>
 
   <div class="page" id="page">
     <!-- rempli par JS -->

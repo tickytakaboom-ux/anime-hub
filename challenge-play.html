@@ -10,10 +10,10 @@
     @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap');
 
     :root {
-      --bg:#0b1220; --bg2:#061226;
-      --card:rgba(13,22,40,0.88); --card-border:rgba(255,255,255,0.07);
-      --accent:#06b6d4; --accent2:#3b82f6;
-      --muted:#7e8fa8; --text:#e6eef6; --radius:16px;
+      --bg:#eee5d4; --bg2:#eee5d4;
+      --card:rgba(13,22,40,0.88); --card-border:rgba(33,31,28,0.07);
+      --accent:#c53427; --accent2:#c53427;
+      --muted:#c53427; --text:#211f1c; --radius:16px;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -40,12 +40,12 @@
     }
     .logo-text {
       font-family: 'Mochiy Pop One','Syne',sans-serif; font-size: 1.4rem; cursor: pointer;
-      background: linear-gradient(90deg,#fff59d,#ffeb3b,#ff9800,#ff5722);
+      background: linear-gradient(90deg,#8c8756,#8c8120,#8c5f1c,#8c371c);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
     .hbtn {
       padding: 8px 14px; border-radius: 10px;
-      border: 1px solid var(--card-border); background: rgba(255,255,255,.05);
+      border: 1px solid var(--card-border); background: rgba(33,31,28,.05);
       color: var(--text); font-family: inherit; font-size: 13px; font-weight: 700;
       cursor: pointer; transition: background .2s, border-color .2s, transform .15s;
       display: flex; align-items: center; gap: 6px; text-decoration: none;
@@ -78,11 +78,11 @@
       font-size: 12px; color: var(--muted); font-weight: 700; margin-bottom: 8px;
       text-transform: uppercase; letter-spacing: .04em;
     }
-    .progress-bar-bg { height: 5px; border-radius: 999px; background: rgba(255,255,255,.07); overflow: hidden; }
+    .progress-bar-bg { height: 5px; border-radius: 999px; background: rgba(33,31,28,.07); overflow: hidden; }
     .progress-bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width .5s ease; }
 
     .score-row { display: flex; gap: 10px; margin-bottom: 20px; }
-    .score-chip { flex: 1; padding: 10px 12px; border-radius: 12px; text-align: center; background: rgba(255,255,255,.04); border: 1px solid var(--card-border); }
+    .score-chip { flex: 1; padding: 10px 12px; border-radius: 12px; text-align: center; background: rgba(33,31,28,.04); border: 1px solid var(--card-border); }
     .score-chip-value { font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 900; color: var(--accent); }
     .score-chip-label { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-top: 2px; }
 
@@ -96,7 +96,7 @@
 
     .answer-input {
       width: 100%; padding: 13px 16px; border-radius: 12px;
-      border: 1px solid var(--card-border); background: rgba(255,255,255,.05);
+      border: 1px solid var(--card-border); background: rgba(33,31,28,.05);
       color: var(--text); font-family: inherit; font-size: 15px;
       outline: none; transition: border-color .2s, box-shadow .2s;
       margin-bottom: 10px;
@@ -107,7 +107,7 @@
     .submit-btn {
       width: 100%; padding: 13px; border-radius: 12px; border: none;
       background: linear-gradient(135deg, var(--accent), var(--accent2));
-      color: #052226; font-family: inherit; font-size: 15px; font-weight: 700;
+      color: #eee5d4; font-family: inherit; font-size: 15px; font-weight: 700;
       cursor: pointer; transition: transform .15s, filter .15s, box-shadow .15s;
       box-shadow: 0 4px 16px rgba(6,182,212,.3);
     }
@@ -115,22 +115,22 @@
     .submit-btn:active { transform: translateY(0); }
 
     .feedback { text-align: center; font-size: 14px; font-weight: 700; min-height: 22px; margin-top: 12px; transition: opacity .2s; }
-    .feedback.success { color: #4ade80; }
-    .feedback.error   { color: #f87171; }
+    .feedback.success { color: #2f8c51; }
+    .feedback.error   { color: #8c4040; }
 
     .result-box { text-align: center; animation: fadeUp .4s ease both; }
     .result-emoji { font-size: 3rem; margin-bottom: 12px; display: block; }
     .result-title { font-family: 'Syne', sans-serif; font-size: 1.6rem; font-weight: 900; margin-bottom: 8px; }
     .result-sub { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
     .result-stats { display: flex; gap: 10px; margin-bottom: 24px; }
-    .result-stat { flex: 1; padding: 12px; border-radius: 12px; text-align: center; background: rgba(255,255,255,.04); border: 1px solid var(--card-border); }
+    .result-stat { flex: 1; padding: 12px; border-radius: 12px; text-align: center; background: rgba(33,31,28,.04); border: 1px solid var(--card-border); }
     .result-stat-value { font-family: 'Syne', sans-serif; font-size: 1.4rem; font-weight: 900; color: var(--accent); }
     .result-stat-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-top: 3px; }
     .result-btns { display: flex; flex-direction: column; gap: 8px; }
-    .btn-primary { padding: 12px; border-radius: 12px; border: none; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #052226; font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: transform .15s, filter .15s; }
+    .btn-primary { padding: 12px; border-radius: 12px; border: none; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #eee5d4; font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: transform .15s, filter .15s; }
     .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.05); }
     .btn-ghost { padding: 12px; border-radius: 12px; border: 1px solid var(--card-border); background: transparent; color: var(--muted); font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, color .2s; }
-    .btn-ghost:hover { background: rgba(255,255,255,.06); color: var(--text); }
+    .btn-ghost:hover { background: rgba(33,31,28,.06); color: var(--text); }
 
     .saving { font-size: 12px; color: var(--muted); text-align: center; margin-top: 10px; display: flex; align-items: center; justify-content: center; gap: 6px; }
     .saving i { animation: spin 1s linear infinite; }
@@ -151,8 +151,9 @@
       font-display: swap;
     }
   </style>
+<link rel="stylesheet" href="manga-pages.css">
 </head>
-<body>
+<body data-manga-page="challenge-play">
 
   <canvas id="stars"></canvas>
 
@@ -160,6 +161,7 @@
     <span class="logo-text" id="homeLogo">AnimeHub</span>
     <a class="hbtn" href="challenge.html"><i class="fa-solid fa-arrow-left"></i> Challenge</a>
   </header>
+<nav class="manga-nav" aria-label="Les univers AnimeHub"><a href="index.html">Accueil</a><a href="animehub.html">Catalogue</a><a href="animelist.html">Ma liste</a><a href="animequiz.html">Quiz</a><a href="animeplay.html">AnimePlay</a></nav>
 
   <div class="page">
     <div class="card" id="quizCard">
