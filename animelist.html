@@ -1181,8 +1181,8 @@
     onAuthStateChanged(auth, async user => {
       if (!user) {
         userBox.style.display = 'none';
-        skeletonGrid.style.display = 'none';
-        pageLoader.style.display = 'none';
+        await loadAnimes();
+        applyFilters();
         return;
       }
 
